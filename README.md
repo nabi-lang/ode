@@ -16,7 +16,7 @@ refinement. Pure Nabi, so it runs on every target, wasm included.
 nabi add ode
 ```
 
-Needs Nabi 0.1 or later. It depends on `linalg` (the Newton systems of the
+Needs Nabi 0.2 or later. It depends on `linalg` (the Newton systems of the
 implicit methods).
 
 ## Usage
